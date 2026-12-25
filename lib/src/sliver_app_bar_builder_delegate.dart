@@ -272,9 +272,9 @@ class SliverAppBarBuilderDelegate extends SliverPersistentHeaderDelegate {
                       ),
 
                     // Trailing Actions.
-                    Positioned(
+                    PositionedDirectional(
                       top: collapseTrailingActions ? (-expandRatio * barHeightTmp) : 0,
-                      right: 0,
+                      end: 0,
                       child: Container(
                         color: debug ? Colors.green.withValues(alpha: 0.5) : null,
                         height: collapseTrailingActions ? barHeightTmp : barHeightTransformed,
@@ -296,9 +296,9 @@ class SliverAppBarBuilderDelegate extends SliverPersistentHeaderDelegate {
                     ),
 
                     // Leading Actions.
-                    Positioned(
+                    PositionedDirectional(
                       top: collapseLeadingActions ? (-expandRatio * barHeightTmp) : 0,
-                      left: 0,
+                      start: 0,
                       child: Container(
                         color: debug ? Colors.orange.withValues(alpha: 0.5) : null,
                         height: collapseLeadingActions ? barHeightTmp : barHeightTransformed,
